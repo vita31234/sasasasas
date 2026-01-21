@@ -6,55 +6,6 @@ local _call12 = Instance.new('ScreenGui', game:GetService('Players').LocalPlayer
 _call12.ResetOnSpawn = false
 _call12.Name = 'BypassGUI'
 
-local _call14 = Instance.new('Frame', _call12)
-
-_call14.Size = UDim2.new(1, 0, 1, 0)
-_call14.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-_call14.BackgroundTransparency = 1
-
-local _call20 = Instance.new('TextLabel', _call14)
-
-_call20.Size = UDim2.new(1, 0, 1, 0)
-_call20.BackgroundTransparency = 1
-_call20.TextColor3 = Color3.fromRGB(255, 255, 255)
-_call20.TextScaled = true
-_call20.Font = Enum.Font.GothamBlack
-_call20.TextTransparency = 1
-_call20.Text = 'WAIT A SEC...'
-
-local _call30 = _call7:Create(_call14, TweenInfo.new(1), {BackgroundTransparency = 0})
-
-_call30:Play()
-
-local _call36 = _call7:Create(_call20, TweenInfo.new(1), {TextTransparency = 0})
-
-_call36:Play()
-task.wait(3)
-
-_call20.Text = 'ATLANTIC.DEV IS BACK ????????????'
-
-task.wait(2)
-
-local _call42 = _call7:Create(_call14, TweenInfo.new(1), {BackgroundTransparency = 1})
-
-_call42:Play()
-
-local _call48 = _call7:Create(_call20, TweenInfo.new(1), {TextTransparency = 1})
-
-_call48:Play()
-task.wait(1)
-_call12:Destroy()
-
-local _Actions54 = workspace.FE.Actions
-
-_Actions54:FindFirstChild('KeepYourHeadUp')
-_Actions54.KeepYourHeadUp:Destroy()
-
-local _call61 = Instance.new('RemoteEvent')
-
-_call61.Name = 'KeepYourHeadUp'
-_call61.Parent = _Actions54
-
 local _call63 = game:GetService('HttpService')
 local _call65 = game:GetService('Players')
 local _call69 = game:GetService('Stats')
